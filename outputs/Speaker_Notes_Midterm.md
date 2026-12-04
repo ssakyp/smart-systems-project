@@ -6,7 +6,7 @@ Total: 1567 words ≈ 10.4 minutes at 150 words per minute (about one minute per
 
 *≈ 0:46 min (116 words)*
 
-Good morning. We are Rakhimzhanov Amangeldy and Nurkin Aidar. Our project is called Smart Traffic Lights That Learn. It is a systematic literature review of reinforcement learning for traffic signal control, and the subtitle says what we care about most: the road from simulation to real streets. In a systematic review we do not run our own experiments. Instead, we collect, filter and analyse published research using a strict and reproducible method. In the next ten minutes we will explain the problem, our research questions, how we search and screen the literature, the main idea of our review, what we have already built, and finally why we consider the project to be about fifty percent complete.
+Good morning. We are Rakhimzhanov Amangeldy, Nurkin Aidar, and Sultan Sakyp. Our project is called Smart Traffic Lights That Learn. It is a systematic literature review of reinforcement learning for traffic signal control, and the subtitle says what we care about most: the road from simulation to real streets. In a systematic review we do not run our own experiments. Instead, we collect, filter and analyse published research using a strict and reproducible method. In the next ten minutes we will explain the problem, our research questions, how we search and screen the literature, the main idea of our review, what we have already built, and finally why we consider the project to be about fifty percent complete.
 
 ## Slide 2 — Why traffic lights should learn
 

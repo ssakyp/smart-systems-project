@@ -73,17 +73,17 @@ Codebook with controlled vocabularies: Document 19–21 and `data/protocol/codeb
 * Sensitivity analysis: excluding Limited-quality studies; excluding families that contribute > 10 % of entries.
 
 ## 10. Reviewer responsibilities
-| Task | R1 (Amangeldy) | R2 (Aidar) |
-|---|---|---|
-| Search execution & export | Scopus, IEEE Xplore | Web of Science, citation chaining |
-| Search log / PRISMA-S | Owner | Verifier |
-| Title/abstract screening | Calibration + 50 % | Calibration + 50 % |
-| Full-text screening | 100 % | 100 % |
-| QA | 100 % | 100 % |
-| Technical extraction | Owner | 20 % verification |
-| Quantitative extraction | Owner | 100 % verification |
-| Synthesis & figures | Shared | Shared |
-| Disagreements | Discussion; unresolved → decided by consensus with supervisor | |
+| Task | R1 (Amangeldy) | R2 (Aidar) | R3 (Sultan) |
+|---|---|---|---|
+| Search execution & export | Scopus, IEEE Xplore | Web of Science, citation chaining | Search validation & protocol lock |
+| Search log / PRISMA-S | Owner | Verifier | Protocol & audit verification |
+| Title/abstract screening | Calibration + 50 % | Calibration + 50 % | Calibration audit & tie-breaking |
+| Full-text screening | 100 % | 100 % | Amendment A1 & conflict resolution |
+| QA | 100 % | 100 % | Weighted κ & QA audit |
+| Technical extraction | Owner | 20 % verification | Deterministic enrichment & validation |
+| Quantitative extraction | Owner | 100 % verification | Cross-check & RI verification |
+| Synthesis & figures | Shared | Shared | Pipeline execution & synthesis audit |
+| Disagreements | Discussion; unresolved → decided by consensus across R1–R3 & supervisor | | |
 
 ## 11. Tools
 Python pipeline in this repository (`slr/`), master evidence workbook (`outputs/Master_Evidence_Register.xlsx`), reference manager (Zotero) for PDFs.

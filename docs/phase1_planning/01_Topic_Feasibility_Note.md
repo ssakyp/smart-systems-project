@@ -3,7 +3,7 @@
 | Item | Value |
 |---|---|
 | Project | Smart Traffic Lights That Learn |
-| Authors | Rakhimzhanov Amangeldy, Nurkin Aidar |
+| Authors | Rakhimzhanov Amangeldy, Nurkin Aidar, Sultan Sakyp |
 | Document version | 1.0 |
 | Status | Final (planning phase) |
 
