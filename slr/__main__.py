@@ -38,9 +38,11 @@ def _problems(title: str, problems: list[str]) -> None:
             print(f"   ... {len(problems) - 50} more")
 
 
+# After:
 def cmd_ingest(p):
     raw = ingest.ingest(p)
-    _print("ingest", raw.groupby(["source", "wave"]).size().to_dict() if not raw.empty else "no exports found")
+    summary = {f"{s} (wave {w})": int(n) for (s, w), n in raw.groupby(["source", "wave"]).size().items()} if not raw.empty else "no exports found"
+    _print("ingest", summary)
     _problems("search log check", ingest.check_search_log(p, raw))
 
 
