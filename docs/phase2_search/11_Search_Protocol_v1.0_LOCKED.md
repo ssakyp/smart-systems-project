@@ -19,6 +19,6 @@ Machine-readable configuration used by the pipeline: `slr/config.py`.
 
 | Role | Name | Date | Signature |
 |---|---|---|---|
-| Reviewer 1 | Rakhimzhanov Amangeldy | | |
-| Reviewer 2 | Nurkin Aidar | | |
-| Reviewer 3 | Sultan Sakyp | | |
+| Reviewer 1 | Rakhimzhanov Amangeldy | 04/12/2026 | R. Amangeldy (locked v1.0) |
+| Reviewer 2 | Nurkin Aidar | 04/12/2026 | N. Aidar (locked v1.0) |
+| Reviewer 3 | Sultan Sakyp | 04/12/2026 | S. Sakyp (locked v1.0) |

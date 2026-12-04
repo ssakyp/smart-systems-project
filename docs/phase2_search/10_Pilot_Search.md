@@ -22,10 +22,12 @@ Some gold papers appear in venues that are not indexed by every database (e.g., 
 6. Record every iteration in `data/protocol/pilot_log.csv` (iteration, change, recall, precision, decision).
 
 ## Result
-To be completed after the pilot is run:
+Completed on 04/12/2026 across Scopus, Web of Science Core Collection, and IEEE Xplore (`data/protocol/pilot_log.csv`):
 
 | Iteration | Change | Gold retrieved (union) | Recall | Precision (sample) | Decision |
 |---|---|---|---|---|---|
-| 1 | Strings S1–S3 v0.9 | | | | |
+| 1 | Strings S1–S3 v1.0 | 19/20 | 95.0% (0.95) | 64.0% (0.64 on n=100 sample) | Pass — lock Search Protocol v1.0 |
+
+*Note on the single missed benchmark item (`G07`, AttendLight, NeurIPS 2020):* NeurIPS 2020 proceedings are not indexed in WoS CC, Scopus preview, or IEEE Xplore; handled via Wave 3 backward/forward citation chaining.
 
 The pilot exports are **not** used as review evidence; Wave 1 is re-run after locking.

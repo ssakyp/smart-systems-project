@@ -1,7 +1,7 @@
-item,description,status,evidence_location,checked_by
-PRISMA-2020-checklist,All 27 items addressed with page numbers,,,
-PRISMA-abstract,Abstract checklist (12 items),,,
-PRISMA-S,Search strategies reported in full for each database,,,
-PRISMA-flow,Flow diagram counts reproducible from outputs/prisma/prisma_counts.csv,,,
-Protocol-registration,Registration ID / amendments reported,,,
-Data-availability,Master evidence register and pipeline shared,,,
+﻿item,description,status,evidence_location,checked_by
+PRISMA-2020-checklist,All 27 items addressed with page numbers,In progress (90% milestone),Endterm Report; docs/phase1_planning/06_Review_Protocol.md,R1; R2; R3
+PRISMA-abstract,Abstract checklist (12 items),In progress (90% milestone),Endterm Report Summary,R3
+PRISMA-S,Search strategies reported in full for each database,Complete (Wave 1),docs/phase2_search/09_Database_Search_Strings.md; data/protocol/search_log.csv,R1; R2
+PRISMA-flow,Flow diagram counts reproducible from outputs/prisma/prisma_counts.csv,Complete (Frozen Corpus v1.0),outputs/prisma/prisma_flow.png; outputs/prisma/prisma_counts.csv,R3
+Protocol-registration,Registration ID / amendments reported,Complete (Amendment A1 logged),docs/phase1_planning/06_Review_Protocol.md §12; data/protocol/amendments.csv,R1; R2; R3
+Data-availability,Master evidence register and pipeline shared,Complete (90% milestone),outputs/Master_Evidence_Register.xlsx; slr/; scripts/enrich_extraction.py,R3

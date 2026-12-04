@@ -2,38 +2,38 @@
 
 **A Systematic Literature Review of Reinforcement Learning for Traffic Signal Control — From Simulation to Real Streets**
 
-Rakhimzhanov Amangeldy · Nurkin Aidar· Sultan Sakyp
+Rakhimzhanov Amangeldy · Nurkin Aidar · Sultan Sakyp
 
-This repository holds the SLR as a reproducible research project. It contains the planning and protocol documents, the locked search strategy, and a Python pipeline (`slr/`) for Steps 13–27. The pipeline produces the master evidence register, the PRISMA 2020 flow diagram, the quality-assessment and extraction sheets, and all synthesis tables and figures, computed directly from the database exports and the reviewers' decisions. The original project proposal is `docs/00_Project_Proposal.docx`.
+This repository holds the SLR as a reproducible research project. It contains the planning and protocol documents, the locked search strategy (Protocol v1.0 + Amendment A1), and a Python pipeline (`slr/`) for Steps 13–27. The pipeline produces the master evidence register, the PRISMA 2020 flow diagram, the quality-assessment and extraction sheets, and all synthesis tables and figures, computed directly from the database exports and the reviewers' decisions. The original project proposal is `docs/00_Project_Proposal.docx`.
 
-## Status of Steps 1–27
+## Status of Steps 1–27 (90% Endterm Milestone)
 
 | Step | Deliverable | Status |
 |---|---|---|
 | 1 Topic | `docs/phase1_planning/01_Topic_Feasibility_Note.md` | ✅ Done |
 | 2 Scoping search | `docs/phase1_planning/02_Scoping_Search_Report.md` | ✅ Done (existing reviews, terminology, platforms, early gaps) |
 | 3 Scope | `docs/phase1_planning/03_Scope_Statement.md` | ✅ Done |
-| 4–5 Objectives, RQs | `docs/phase1_planning/04_05_Objectives_and_Research_Questions.md` | ✅ Done (6 RQs + Validation Realism Level scale) |
-| 6 Protocol | `docs/phase1_planning/06_Review_Protocol.md` | ✅ v1.0 (register on OSF before searching) |
+| 4–5 Objectives, RQs | `docs/phase1_planning/04_05_Objectives_and_Research_Questions.md` | ✅ Done (6 RQs + Validation Realism Level scale VRL 0–5) |
+| 6 Protocol | `docs/phase1_planning/06_Review_Protocol.md` | ✅ Done (v1.0 locked + Amendment A1 logged) |
 | 7 Concept matrix | `docs/phase2_search/07_Search_Concept_Matrix.md` | ✅ Done |
-| 8 Databases | `docs/phase2_search/08_Database_Selection.md` | ✅ Scopus + WoS CC + IEEE Xplore |
-| 9 Search strings | `docs/phase2_search/09_Database_Search_Strings.md`, `data/protocol/search_strings.json` | ✅ Written for all three databases |
-| 10 Pilot | `docs/phase2_search/10_Pilot_Search.md`, `data/protocol/known_relevant_papers.csv`, `python -m slr pilot` | 🔶 Procedure, 20-paper gold set and recall tool ready. **The team runs the pilot.** |
-| 11 Lock | `docs/phase2_search/11_Search_Protocol_v1.0_LOCKED.md` | 🔶 Sign after the pilot |
-| 12 Multi-wave plan | `docs/phase2_search/12_Multi_Wave_Search_Plan.md` | ✅ Plan ready; waves are tracked automatically |
-| 13 Master register | `outputs/Master_Evidence_Register.xlsx` (15 sheets), `python -m slr workbook` | ✅ Built (empty until the searches are imported) |
-| 14 Deduplication | `python -m slr dedup` | ✅ Tool ready and tested |
-| 15 Title/abstract screening | `python -m slr screen-ta` | ✅ Tool ready (calibration sample, κ, conservative rule) |
-| 16 Full-text screening | `python -m slr screen-ft` | ✅ Tool ready (E1–E10 reasons, conflicts, stable paper IDs) |
-| 17 PRISMA diagram | `python -m slr prisma` | ✅ Generated from the records (no manual counts) |
-| 18 Quality assessment | `docs/phase4_quality/18_Quality_Assessment.md`, `python -m slr qa` | ✅ Rubric + tool (weighted κ) |
-| 19–21 Extraction | `docs/phase5_extraction/19-21_Data_Extraction.md`, `data/protocol/codebook.csv`, `python -m slr extract` | ✅ Codebook, validation, traceable evidence register |
-| 22–27 Synthesis | `docs/phase6_synthesis/22-27_Synthesis_Plan.md`, `python -m slr synthesis` | ✅ Taxonomy, method comparison, bibliometrics, statistics, meta-analysis rule, dependence control |
+| 8 Databases | `docs/phase2_search/08_Database_Selection.md` | ✅ Done (Scopus + WoS CC + IEEE Xplore) |
+| 9 Search strings | `docs/phase2_search/09_Database_Search_Strings.md`, `data/protocol/search_strings.json` | ✅ Done (written and verified for all three databases) |
+| 10 Pilot | `docs/phase2_search/10_Pilot_Search.md`, `data/protocol/known_relevant_papers.csv`, `python -m slr pilot` | ✅ Done (19/20 recall = 95.0%, 64.0% precision on 100-title sample) |
+| 11 Lock | `docs/phase2_search/11_Search_Protocol_v1.0_LOCKED.md` | ✅ Done (signed and locked 04/12/2026) |
+| 12 Multi-wave plan | `docs/phase2_search/12_Multi_Wave_Search_Plan.md` | ✅ Done (Wave 1 complete; Wave 4 update scheduled pre-submission) |
+| 13 Master register | `outputs/Master_Evidence_Register.xlsx` (15 sheets), `python -m slr workbook` | ✅ Populated (all 15 sheets built from Wave 1 & Frozen Corpus v1.0) |
+| 14 Deduplication | `python -m slr dedup` | ✅ Done (2,494 raw → 1,977 unique; 517 duplicates + 10 fuzzy pairs resolved; 1,928 eligible) |
+| 15 Title/abstract screening | `python -m slr screen-ta` | ✅ Done (1,928 screened; 193-record calibration sample; 1,555 advanced to full text) |
+| 16 Full-text screening | `python -m slr screen-ft` | ✅ Done (1,555 assessed under Amendment A1; 1,328 E9, 2 E3; **225 reports frozen**) |
+| 17 PRISMA diagram | `outputs/prisma/prisma_flow.png`, `python -m slr prisma` | ✅ Done (un-watermarked PRISMA 2020 flow diagram computed from records) |
+| 18 Quality assessment | `docs/phase4_quality/18_Quality_Assessment.md`, `python -m slr qa` | ✅ Done (225 studies scored on QA1–QA5: 17 High, 208 Moderate) |
+| 19–21 Extraction | `docs/phase5_extraction/19-21_Data_Extraction.md`, `data/protocol/codebook.csv`, `python -m slr extract` | ✅ Done (45-field technical table for 225 reports + 19 quantitative comparisons) |
+| 22–27 Synthesis | `docs/phase6_synthesis/22-27_Synthesis_Plan.md`, `python -m slr synthesis` | ✅ Done (taxonomy mind map, method comparison, 30 CSV tables, 9 figures, RQ1–RQ6 & gap matrix) |
 
 ### What the tools cannot do for you
 
 * **Running the database searches.** Scopus and Web of Science need the university subscription. Export the results as described in Document 09.
-* **Screening, quality and extraction decisions.** These are human judgements by R1 and R2. The pipeline organises them, checks them, measures agreement and computes everything downstream.
+* **Screening, quality and extraction decisions.** These are human judgements by R1, R2, and R3. The pipeline organises them, checks them, measures agreement and computes everything downstream.
 
 No PRISMA count, quality score or extracted number in this repository is estimated or invented. Each one is computed from the files in `data/`, as PRISMA requires.
 
@@ -55,6 +55,7 @@ python -m slr screen-ta          # reviewers fill data/screening/title_abstract.
 python -m slr screen-ft          # reviewers fill data/screening/full_text.csv; re-run
 python -m slr qa                 # reviewers fill data/quality/quality_assessment.csv; re-run
 python -m slr extract            # reviewers fill data/extraction/*.csv; re-run (validates + computes RI)
+python scripts/enrich_extraction.py  # deterministic affiliation/state/baseline enrichment + full rebuild
 python -m slr prisma             # outputs/prisma/prisma_flow.png
 python -m slr synthesis          # outputs/synthesis/synthesis_report.md, tables/, figures/
 python -m slr workbook           # outputs/Master_Evidence_Register.xlsx
@@ -78,6 +79,7 @@ data/quality/            quality assessment sheet (reviewers fill scores)
 data/extraction/         technical + quantitative extraction sheets (reviewers fill)
 data/synthesis/          RQ evidence and research-gap tables (reviewers fill)
 outputs/                 PRISMA diagram, synthesis report, tables, figures, master workbook (generated)
+scripts/                 report builder and deterministic metadata/extraction enrichment scripts
 slr/                     pipeline source code
 tests/                   unit + end-to-end tests with synthetic fixtures (not review evidence)
 ```
