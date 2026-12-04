@@ -47,9 +47,17 @@ Counts are numbers of included papers; multi-valued fields can sum to more than 
 
 **State**
 
-- queue_length: 225
-- waiting_time: 225
-- current_phase: 225
+- current_phase: 183
+- queue_length: 103
+- vehicle_count: 77
+- waiting_time: 69
+- cv_trajectory: 39
+- speed: 35
+- pressure: 24
+- raw_camera: 13
+- occupancy: 12
+- phase_duration: 11
+- position_matrix_image: 1
 
 **Action**
 
@@ -82,10 +90,12 @@ Counts are numbers of included papers; multi-valued fields can sum to more than 
 **Baselines**
 
 - fixed_time: 225
-- rl: 91
+- rl: 166
+- other_adaptive: 19
 - max_pressure: 15
 - actuated: 13
-- scats_scoot: 1
+- scats_scoot: 2
+- sotl: 1
 
 **Deployment barriers**
 
@@ -140,9 +150,17 @@ mindmap
       hierarchical (9)
       none (9)
     State
-      queue_length (225)
-      waiting_time (225)
-      current_phase (225)
+      current_phase (183)
+      queue_length (103)
+      vehicle_count (77)
+      waiting_time (69)
+      cv_trajectory (39)
+      speed (35)
+      pressure (24)
+      raw_camera (13)
+      occupancy (12)
+      phase_duration (11)
+      position_matrix_image (1)
     Action
       phase_selection (200)
       phase_duration (25)
@@ -165,10 +183,12 @@ mindmap
       vissim (1)
     Baselines
       fixed_time (225)
-      rl (91)
+      rl (166)
+      other_adaptive (19)
       max_pressure (15)
       actuated (13)
-      scats_scoot (1)
+      scats_scoot (2)
+      sotl (1)
     Deployment barriers
       sim_to_real_gap (219)
       robustness (196)

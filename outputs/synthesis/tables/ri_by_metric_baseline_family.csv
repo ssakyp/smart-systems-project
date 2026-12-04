@@ -1,7 +1,10 @@
 ﻿metric,baseline_class,level,n_values,n_papers,n_families,min,q1,median,q3,max,mean,sd
 delay,actuated,family,1,1,1,21.9,21.9,21.9,21.9,21.9,21.9,
-delay,fixed_time,family,3,3,3,10.11,13.9,17.7,27.85,38.0,21.94,14.42
-queue_length,fixed_time,family,5,5,5,11.2,12.64,24.38,36.0,42.9,25.42,14.0
+delay,fixed_time,family,2,2,2,10.11,12.01,13.9,15.8,17.7,13.9,5.37
+delay,rl,family,1,1,1,38.0,38.0,38.0,38.0,38.0,38.0,
+queue_length,fixed_time,family,2,2,2,12.64,15.58,18.51,21.44,24.38,18.51,8.3
+queue_length,rl,family,3,3,3,11.2,23.6,36.0,39.45,42.9,30.03,16.67
 throughput,fixed_time,family,2,2,2,1.31,5.43,9.56,13.68,17.8,9.56,11.66
-travel_time,fixed_time,family,4,4,4,1.31,6.18,18.0,30.48,37.33,18.66,16.92
+travel_time,fixed_time,family,2,2,2,37.33,39.09,40.84,42.6,44.36,40.84,4.97
+travel_time,rl,family,2,2,2,7.8,12.9,18.0,23.1,28.2,18.0,14.42
 waiting_time,fixed_time,family,4,4,4,12.92,21.66,25.96,31.5,44.0,27.21,12.82

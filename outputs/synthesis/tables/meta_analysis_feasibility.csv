@@ -1,7 +1,10 @@
 ﻿metric,baseline_class,families_total,families_with_dispersion,units,meta_analysis_feasible
 delay,actuated,1,0,,N
-delay,fixed_time,3,0,,N
-queue_length,fixed_time,5,0,,N
+delay,fixed_time,2,0,,N
+delay,rl,1,0,,N
+queue_length,fixed_time,2,0,,N
+queue_length,rl,3,0,,N
 throughput,fixed_time,2,0,,N
-travel_time,fixed_time,4,0,,N
+travel_time,fixed_time,2,0,,N
+travel_time,rl,2,0,,N
 waiting_time,fixed_time,4,0,,N

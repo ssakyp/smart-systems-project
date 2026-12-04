@@ -1,6 +1,8 @@
 ﻿baseline_classes,n_papers,percent
 fixed_time,225,100.0
-rl,91,40.4
+rl,166,73.8
+other_adaptive,19,8.4
 max_pressure,15,6.7
 actuated,13,5.8
-scats_scoot,1,0.4
+scats_scoot,2,0.9
+sotl,1,0.4

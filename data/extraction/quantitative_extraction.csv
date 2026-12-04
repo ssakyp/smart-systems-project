@@ -3,18 +3,18 @@ Q0001,P091,primary_scenario,travel_time,DQN,,fixed_time,fixed_time,,37.33,%,,,,0
 Q0002,P134,primary_scenario,waiting_time,DQN,,fixed_time,fixed_time,,44,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P134,0,lower,44
 Q0003,P137,primary_scenario,waiting_time,DQN,,fixed_time,fixed_time,,12.92,%,,,,1,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P137,1,lower,12.92
 Q0004,P138,primary_scenario,queue_length,DQN,,fixed_time,fixed_time,,12.64,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P138,0,lower,12.64
-Q0005,P141,primary_scenario,travel_time,Offline-RL,,fixed_time,fixed_time,,7.8,%,,,,1,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P141,1,lower,7.8
-Q0006,P141,primary_scenario,queue_length,Offline-RL,,fixed_time,fixed_time,,11.2,%,,,,1,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P141,1,lower,11.2
+Q0005,P141,primary_scenario,travel_time,Offline-RL,,SOTA RL baseline,rl,,7.8,%,,,,1,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P141,1,lower,7.8
+Q0006,P141,primary_scenario,queue_length,Offline-RL,,SOTA RL baseline,rl,,11.2,%,,,,1,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P141,1,lower,11.2
 Q0007,P143,primary_scenario,waiting_time,SAC,,fixed_time,fixed_time,,24.57,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P143,0,lower,24.57
-Q0008,P150,primary_scenario,travel_time,DQN,,fixed_time,fixed_time,,28.2,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P150,0,lower,28.2
-Q0009,P150,primary_scenario,queue_length,DQN,,fixed_time,fixed_time,,42.9,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P150,0,lower,42.9
+Q0008,P150,primary_scenario,travel_time,DQN,,SOTA RL baseline,rl,,28.2,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P150,0,lower,28.2
+Q0009,P150,primary_scenario,queue_length,DQN,,SOTA RL baseline,rl,,42.9,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P150,0,lower,42.9
 Q0010,P152,primary_scenario,delay,DQN,,fixed_time,fixed_time,,17.7,%,,,,4,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P152,4,lower,17.7
-Q0011,P168,primary_scenario,travel_time,MBRL,,fixed_time,fixed_time,,1.31,%,,,,2,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P168,2,lower,1.31
+Q0011,P168,primary_scenario,travel_time,MBRL,,fixed_time,fixed_time,,44.36,%,,,,2,Urban expressway multi-bottleneck SUMO evaluation (vs no-control/fixed baseline),Abstract / Results summary (verify table in PDF),R1,R2,P168,2,lower,44.36
 Q0012,P168,primary_scenario,throughput,MBRL,,fixed_time,fixed_time,,1.31,%,,,,2,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P168,2,higher,1.31
 Q0013,P172,primary_scenario,delay,MADDPG,,fixed_time,fixed_time,,10.11,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P172,0,lower,10.11
 Q0014,P178,primary_scenario,waiting_time,PPO,,fixed_time,fixed_time,,27.34,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P178,0,lower,27.34
 Q0015,P183,primary_scenario,delay,LLM-RL,,actuated,actuated,,21.9,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P183,0,lower,21.9
 Q0016,P195,primary_scenario,queue_length,DQN,,fixed_time,fixed_time,,24.38,%,,,,1,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P195,1,lower,24.38
 Q0017,P217,primary_scenario,throughput,A2C/MA2C,,fixed_time,fixed_time,,17.8,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P217,0,higher,17.8
-Q0018,P222,primary_scenario,delay,D3QN,,fixed_time,fixed_time,,38,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P222,0,lower,38
-Q0019,P222,primary_scenario,queue_length,D3QN,,fixed_time,fixed_time,,36,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P222,0,lower,36
+Q0018,P222,primary_scenario,delay,D3QN,,SOTA RL baseline,rl,,38,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P222,0,lower,38
+Q0019,P222,primary_scenario,queue_length,D3QN,,SOTA RL baseline,rl,,36,%,,,,0,Reported primary evaluation comparison,Abstract / Results summary (verify table in PDF),R1,R2,P222,0,lower,36
