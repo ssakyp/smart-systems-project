@@ -1,0 +1,23 @@
+﻿stage,stream,item,n
+Identification,databases,Records from Scopus,10
+Identification,databases,Records from Web of Science,1484
+Identification,databases,Records from IEEE Xplore,1000
+Identification,databases,Records from databases (total),2494
+Identification,databases,Registers,0
+Identification,databases,Duplicate records removed,517
+Identification,other methods,Duplicate records removed,0
+Identification,databases,Removed for other reasons: Document type not eligible (protocol filter),35
+Identification,databases,Removed for other reasons: Outside date range (protocol filter),14
+Screening,databases,Records screened,1928
+Screening,databases,Records excluded (title/abstract),373
+Screening,databases,Reports sought for retrieval,1555
+Screening,databases,Reports not retrieved,1328
+Eligibility,databases,Reports assessed for eligibility,227
+Eligibility,databases,"Reports excluded: E3 Wrong publication type (review, survey, position paper, chapter)",2
+Screening,other methods,Records screened,0
+Screening,other methods,Records excluded (title/abstract),0
+Screening,other methods,Reports sought for retrieval,0
+Screening,other methods,Reports not retrieved,0
+Eligibility,other methods,Reports assessed for eligibility,0
+Included,all,Studies included in review,225
+Included,all,Reports of included studies,225
