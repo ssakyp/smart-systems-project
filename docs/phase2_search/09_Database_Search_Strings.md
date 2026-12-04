@@ -25,7 +25,7 @@ TS=( ("reinforcement learning" OR "Q-learning" OR "deep Q-network*" OR DQN OR "a
 ```
 
 Refine after running: Document Types = *Article*, *Proceedings Paper*, *Early Access*; Languages = *English*.
-Export: *Export → Tab delimited file*, record content **Full Record**, in batches of 1 000 (`savedrecs.txt`, `savedrecs(1).txt`, …). Save as `data/raw/wos/wos_wave1_YYYYMMDD_partN.txt`.
+Export: *Export → Tab delimited file*, record content **Full Record**, in batches of 1 000 (`pilot_wos_part1.txt`, `savedrecs(1).txt`, …). Save as `data/raw/wos/wos_wave1_YYYYMMDD_partN.txt`.
 
 ---
 
