@@ -1,19 +1,19 @@
 ﻿dimension,value,n_papers,VRL0,VRL1,VRL2,VRL3,VRL4,VRL5,n_field_VRL4plus,candidate_gap
-road users,cav_connected_vehicles,31,16,9,5,0,1,0,1,N
+road users,cav_connected_vehicles,31,17,9,5,0,0,0,0,Y
 road users,emergency_vehicles,9,4,5,0,0,0,0,0,Y
-road users,pedestrians,13,5,3,3,0,2,0,2,N
-road users,private_vehicles,225,103,77,39,1,5,0,5,N
-road users,public_transport,59,24,19,14,1,1,0,1,N
-application context,arterial_corridor,17,9,3,3,0,2,0,2,N
-application context,grid_network,94,89,1,2,1,1,0,1,N
-application context,isolated_intersection,13,5,5,2,0,1,0,1,N
-application context,real_urban_network,101,0,68,32,0,1,0,1,N
-objective,efficiency,225,103,77,39,1,5,0,5,N
+road users,pedestrians,13,5,3,4,0,1,0,1,N
+road users,private_vehicles,225,104,77,42,1,1,0,1,N
+road users,public_transport,59,24,19,15,1,0,0,0,Y
+application context,arterial_corridor,17,9,3,4,0,1,0,1,N
+application context,grid_network,94,90,1,2,1,0,0,0,Y
+application context,isolated_intersection,13,5,5,3,0,0,0,0,Y
+application context,real_urban_network,101,0,68,33,0,0,0,0,Y
+objective,efficiency,225,104,77,42,1,1,0,1,N
 objective,emissions_energy,32,19,5,7,1,0,0,0,Y
 objective,equity_fairness,5,2,1,2,0,0,0,0,Y
 objective,priority,22,13,7,2,0,0,0,0,Y
-objective,robustness,39,16,12,10,0,1,0,1,N
-objective,safety,44,21,12,8,1,2,0,2,N
+objective,robustness,39,16,12,11,0,0,0,0,Y
+objective,safety,44,21,12,10,1,0,0,0,Y
 RL family,actor_critic,23,9,8,6,0,0,0,0,Y
 RL family,hierarchical,13,4,8,1,0,0,0,0,Y
 RL family,llm_rl_hybrid,7,3,4,0,0,0,0,0,Y
@@ -22,4 +22,4 @@ RL family,model_based,11,5,4,2,0,0,0,0,Y
 RL family,offline_rl,5,3,1,1,0,0,0,0,Y
 RL family,policy_gradient,14,9,4,1,0,0,0,0,Y
 RL family,tabular,3,2,1,0,0,0,0,0,Y
-RL family,value_based_deep,141,64,43,28,1,5,0,5,N
+RL family,value_based_deep,141,65,43,31,1,1,0,1,N

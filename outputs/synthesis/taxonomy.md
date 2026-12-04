@@ -97,11 +97,11 @@ Counts are numbers of included papers; multi-valued fields can sum to more than 
 
 **Validation realism**
 
-- VRL0 Synthetic simulation: 103
+- VRL0 Synthetic simulation: 104
 - VRL1 Real-geometry simulation: 77
-- VRL2 Real-data simulation: 39
+- VRL2 Real-data simulation: 42
 - VRL3 HIL / live-data shadow mode: 1
-- VRL4 Field test: 5
+- VRL4 Field test: 1
 - VRL5 Sustained deployment: 0
 
 ```mermaid
@@ -176,10 +176,10 @@ mindmap
       multimodality (51)
       interpretability (3)
     Validation realism
-      VRL0 Synthetic simulation (103)
+      VRL0 Synthetic simulation (104)
       VRL1 Real-geometry simulation (77)
-      VRL2 Real-data simulation (39)
+      VRL2 Real-data simulation (42)
       VRL3 HIL / live-data shadow mode (1)
-      VRL4 Field test (5)
+      VRL4 Field test (1)
       VRL5 Sustained deployment (0)
 ```

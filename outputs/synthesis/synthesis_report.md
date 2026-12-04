@@ -45,66 +45,17 @@ Figures are in `figures/`, all tables as CSV in `tables/`.
 
 | country | n_papers | percent |
 |---|---|---|
-| Peoples R China | 23 | 10.2 |
-| Xin | 5 | 2.2 |
-| Qize | 3 | 1.3 |
-| Zhongjie | 3 | 1.3 |
+| NR (verify affiliation) | 190 | 84.4 |
+| China | 24 | 10.7 |
 | Germany | 3 | 1.3 |
-| Hong | 3 | 1.3 |
-| Mingyuan | 3 | 1.3 |
-| Miaomiao | 2 | 0.9 |
-| Wangzhi | 2 | 0.9 |
-| Lin | 2 | 0.9 |
-| Hyunsoo | 2 | 0.9 |
-| Wanting | 2 | 0.9 |
-| Hua | 2 | 0.9 |
-| Jinwon | 2 | 0.9 |
-| Yilin | 2 | 0.9 |
-| Yifeng | 2 | 0.9 |
-| Jiajie | 2 | 0.9 |
-| Hao | 2 | 0.9 |
-| Yifan | 2 | 0.9 |
-| Xiaoyu | 2 | 0.9 |
-| Xiang | 2 | 0.9 |
-| Meng | 2 | 0.9 |
-| Hankang | 2 | 0.9 |
-| Lang | 1 | 0.4 |
-| Sibin | 1 | 0.4 |
-| Anirudh | 1 | 0.4 |
-| Sunbowen | 1 | 0.4 |
-| Jinwei | 1 | 0.4 |
-| Sweden | 1 | 0.4 |
-| Hang | 1 | 0.4 |
-| Konstantinos | 1 | 0.4 |
-| Ziyang | 1 | 0.4 |
-| Rohit | 1 | 0.4 |
-| Shuhong | 1 | 0.4 |
-| Kattankulathur | 1 | 0.4 |
-| Abu Jafar Md | 1 | 0.4 |
-| Yuchuan | 1 | 0.4 |
-| Vijayalakshmi Karattuppalayam | 1 | 0.4 |
-| Haipeng | 1 | 0.4 |
-| Vasilica Cerasela Doinita | 1 | 0.4 |
-| Mingqian | 1 | 0.4 |
-| Telangana | 1 | 0.4 |
-| Yubing | 1 | 0.4 |
-| Bin | 1 | 0.4 |
-| Amit | 1 | 0.4 |
-| Qinchen | 1 | 0.4 |
-| Fuyue | 1 | 0.4 |
-| Haoyuan | 1 | 0.4 |
-| Hanyang | 1 | 0.4 |
-| Wubing | 1 | 0.4 |
-| Kazakhstan | 1 | 0.4 |
-| Dapeng | 1 | 0.4 |
-| Aoyu | 1 | 0.4 |
+| USA | 1 | 0.4 |
+| Iran | 1 | 0.4 |
+| India | 1 | 0.4 |
 | Spain | 1 | 0.4 |
-| China | 1 | 0.4 |
-| Wenchang | 1 | 0.4 |
-| Chengrui | 1 | 0.4 |
-| Tianchen | 1 | 0.4 |
-| Runhao | 1 | 0.4 |
-| Dang Viet Anh | 1 | 0.4 |
+| Sweden | 1 | 0.4 |
+| Serbia | 1 | 0.4 |
+| Japan | 1 | 0.4 |
+| Kazakhstan | 1 | 0.4 |
 
 ### Application context
 
@@ -181,11 +132,11 @@ Figures are in `figures/`, all tables as CSV in `tables/`.
 
 | vrl | label | n_papers | percent |
 |---|---|---|---|
-| 0 | Synthetic simulation | 103 | 45.8 |
+| 0 | Synthetic simulation | 104 | 46.2 |
 | 1 | Real-geometry simulation | 77 | 34.2 |
-| 2 | Real-data simulation | 39 | 17.3 |
+| 2 | Real-data simulation | 42 | 18.7 |
 | 3 | HIL / live-data shadow mode | 1 | 0.4 |
-| 4 | Field test | 5 | 2.2 |
+| 4 | Field test | 1 | 0.4 |
 | 5 | Sustained deployment | 0 | 0.0 |
 
 ![vrl](figures/fig_vrl_distribution.png)
@@ -315,10 +266,17 @@ _No data yet._
 
 | dimension | value | n_papers | VRL0 | VRL1 | VRL2 | VRL3 | VRL4 | VRL5 | n_field_VRL4plus | candidate_gap |
 |---|---|---|---|---|---|---|---|---|---|---|
+| road users | cav_connected_vehicles | 31 | 17 | 9 | 5 | 0 | 0 | 0 | 0 | Y |
 | road users | emergency_vehicles | 9 | 4 | 5 | 0 | 0 | 0 | 0 | 0 | Y |
+| road users | public_transport | 59 | 24 | 19 | 15 | 1 | 0 | 0 | 0 | Y |
+| application context | grid_network | 94 | 90 | 1 | 2 | 1 | 0 | 0 | 0 | Y |
+| application context | isolated_intersection | 13 | 5 | 5 | 3 | 0 | 0 | 0 | 0 | Y |
+| application context | real_urban_network | 101 | 0 | 68 | 33 | 0 | 0 | 0 | 0 | Y |
 | objective | emissions_energy | 32 | 19 | 5 | 7 | 1 | 0 | 0 | 0 | Y |
 | objective | equity_fairness | 5 | 2 | 1 | 2 | 0 | 0 | 0 | 0 | Y |
 | objective | priority | 22 | 13 | 7 | 2 | 0 | 0 | 0 | 0 | Y |
+| objective | robustness | 39 | 16 | 12 | 11 | 0 | 0 | 0 | 0 | Y |
+| objective | safety | 44 | 21 | 12 | 10 | 1 | 0 | 0 | 0 | Y |
 | RL family | actor_critic | 23 | 9 | 8 | 6 | 0 | 0 | 0 | 0 | Y |
 | RL family | hierarchical | 13 | 4 | 8 | 1 | 0 | 0 | 0 | 0 | Y |
 | RL family | llm_rl_hybrid | 7 | 3 | 4 | 0 | 0 | 0 | 0 | 0 | Y |

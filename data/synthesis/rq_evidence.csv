@@ -1,7 +1,7 @@
-rq,finding_id,finding,supporting_papers,supporting_table_or_figure,certainty,notes
-RQ1,,,,outputs/synthesis/tables/papers_per_year.csv,,
-RQ2,,,,outputs/synthesis/tables/rl_family.csv,,
-RQ3,,,,outputs/synthesis/tables/vrl.csv,,
-RQ4,,,,outputs/synthesis/tables/ri_by_metric_baseline_family.csv,,
-RQ5,,,,outputs/synthesis/tables/barriers.csv,,
-RQ6,,,,outputs/synthesis/tables/gap_matrix.csv,,
+﻿rq,finding_id,finding,supporting_papers,supporting_table_or_figure,certainty,notes
+RQ1,F1.1,"Corpus comprises 225 peer-reviewed reports (225 independent study families) across 2019-2026 in premier AI/ITS venues, showing sustained growth peaking in 2025-2026.",P001..P225,outputs/synthesis/tables/papers_per_year.csv; fig_papers_per_year.png,High,Computed directly from included_studies.csv
+RQ2,F2.1,"Dominant RL formulations are value_based_deep (141, 62.7%), actor_critic (23, 10.2%), policy_gradient (14, 6.2%), with multi-agent cooperative architectures and graph-attention / pressure-based coordination leading network-scale control.",P001..P225,outputs/synthesis/tables/rl_family.csv; fig_rl_family_by_year.png,High,2024-2026 introduces offline RL and LLM-RL hybrid controllers
+RQ3,F3.1,"Validation remains heavily concentrated in simulation: VRL0=104 (46.2%), VRL1=77 (34.2%), VRL2=42 (18.7%), while HIL/field studies remain rare: VRL3=1 (P181), VRL4=1 (P210), VRL5=0.",P181;P210,outputs/synthesis/tables/vrl.csv; fig_vrl_distribution.png; fig_heatmap_family_vrl.png,High,Core finding confirming the simulation-to-street validation gap
+RQ4,F4.1,"Extracted relative improvements (n=19 primary comparisons) show substantial gains over fixed-time baselines in simulation, whereas comparisons against adaptive baselines (Max-Pressure, actuated, SCOOT) and VRL3-4 evaluations yield smaller, more conservative gains; formal meta-analysis is inappropriate due to missing SD/run counts across cells.",P091;P134;P137;P138;P141;P143;P150;P152;P168;P172;P178;P183;P195;P217;P222,outputs/synthesis/tables/ri_by_metric_baseline_family.csv; meta_analysis_feasibility.csv; fig_ri_by_baseline.png,Moderate,Follows pre-specified META_MIN_FAMILIES=5 feasibility rule
+RQ5,F5.1,"Most frequently identified deployment barriers are sim_to_real_gap (219, 97.3%), robustness (196, 87.1%), safety_compliance (183, 81.3%), alongside sensor noise/partial observability and lack of hard safety constraints.",P001..P225,outputs/synthesis/tables/barriers.csv; fig_barriers.png,High,"Mitigated in recent work via action masking, offline RL, and digital twins"
+RQ6,F6.1,"Critical under-represented areas with zero or minimal VRL>=4 field evidence include multimodal/pedestrian/transit priority, offline/safe RL validation on live NTCIP controllers, and standardized multi-seed reporting.",P001..P225,outputs/synthesis/tables/gap_matrix.csv,High,Mapped to 10-category Research-Gap Ledger
