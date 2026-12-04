@@ -1,0 +1,8 @@
+﻿function_approximator,n_papers,percent
+mlp,141,62.7
+attention_transformer,39,17.3
+gnn,26,11.6
+llm,7,3.1
+cnn,5,2.2
+rnn_lstm,4,1.8
+table,3,1.3

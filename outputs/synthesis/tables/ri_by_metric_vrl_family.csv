@@ -1,0 +1,12 @@
+﻿metric,vrl_effective,level,n_values,n_papers,n_families,min,q1,median,q3,max,mean,sd
+delay,0,family,3,3,3,10.11,16.0,21.9,29.95,38.0,23.34,14.0
+delay,4,family,1,1,1,17.7,17.7,17.7,17.7,17.7,17.7,
+queue_length,0,family,3,3,3,12.64,24.32,36.0,39.45,42.9,30.51,15.86
+queue_length,1,family,2,2,2,11.2,14.5,17.79,21.08,24.38,17.79,9.32
+throughput,0,family,1,1,1,17.8,17.8,17.8,17.8,17.8,17.8,
+throughput,2,family,1,1,1,1.31,1.31,1.31,1.31,1.31,1.31,
+travel_time,0,family,2,2,2,28.2,30.48,32.76,35.05,37.33,32.76,6.46
+travel_time,1,family,1,1,1,7.8,7.8,7.8,7.8,7.8,7.8,
+travel_time,2,family,1,1,1,1.31,1.31,1.31,1.31,1.31,1.31,
+waiting_time,0,family,3,3,3,24.57,25.96,27.34,35.67,44.0,31.97,10.51
+waiting_time,1,family,1,1,1,12.92,12.92,12.92,12.92,12.92,12.92,

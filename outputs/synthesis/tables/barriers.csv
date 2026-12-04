@@ -1,0 +1,6 @@
+﻿barriers,n_papers,percent
+sim_to_real_gap,219,97.3
+robustness,196,87.1
+safety_compliance,183,81.3
+multimodality,51,22.7
+interpretability,3,1.3

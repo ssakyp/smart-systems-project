@@ -1,0 +1,7 @@
+﻿vrl,label,n_papers,percent
+0,Synthetic simulation,103,45.8
+1,Real-geometry simulation,77,34.2
+2,Real-data simulation,39,17.3
+3,HIL / live-data shadow mode,1,0.4
+4,Field test,5,2.2
+5,Sustained deployment,0,0.0

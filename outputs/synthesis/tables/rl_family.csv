@@ -1,0 +1,10 @@
+﻿rl_family,n_papers,percent
+value_based_deep,141,62.7
+actor_critic,23,10.2
+policy_gradient,14,6.2
+hierarchical,13,5.8
+model_based,11,4.9
+meta_rl,8,3.6
+llm_rl_hybrid,7,3.1
+offline_rl,5,2.2
+tabular,3,1.3
