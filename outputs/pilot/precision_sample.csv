@@ -1,101 +1,65 @@
 ﻿source,title,year,venue,plausibly_relevant
-wos,Eco-driving strategies using reinforcement learning for mixed traffic in the vicinity of signalized intersections,2024,TRANSPORTATION RESEARCH PART C-EMERGING TECHNOLOGIES,
-wos,Flexible Traffic Signal Control via Multi-Objective Reinforcement Learning,2023,IEEE ACCESS,
-wos,Large-Scale Traffic Signal Control Using a Novel Multiagent Reinforcement Learning,2021,IEEE TRANSACTIONS ON CYBERNETICS,
-ieee,Deep Imitation Learning for Traffic Signal Control and Operations Based on Graph Convolutional Neural Networks,2020,2020 IEEE 23rd International Conference on Intelligent Transportation Systems (ITSC),
-wos,Assessment of Reward Functions for Reinforcement Learning Traffic Signal Control under Real-World Limitations,2020,"2020 IEEE INTERNATIONAL CONFERENCE ON SYSTEMS, MAN, AND CYBERNETICS (SMC)",
-wos,Deep Reinforcement Learning Two-Way Transit Signal Priority Algorithm for Optimizing Headway Adherence and Speed,2023,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,
-ieee,STGIC: Spatio-Temporal Graph Intention Coordination for Multi-Agent Traffic Signal Control,2026,"2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
-ieee,Development of Machine Intelligence for Self-Driving Vehicles Through Video Capturing,2024,2024 20th IEEE/ASME International Conference on Mechatronic and Embedded Systems and Applications (MESA),
-wos,GAN and Multi-Agent DRL Based Decentralized Traffic Light Signal Control,2022,IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY,
-ieee,Development of Dynamic Traffic Control Based on Congestion Level Using IoT,2025,2025 International Conference on Computing and Communication Technologies (ICCCT),
-wos,FGLight: Learning Neighbor-level Information for Traffic Signal Control,2025,"PROCEEDINGS OF THE 24TH INTERNATIONAL CONFERENCE ON AUTONOMOUS AGENTS AND MULTIAGENT SYSTEMS, AAMAS 2025",
-ieee,Learning-Based Collaborative Speed Planning and Energy Management of Electric Vehicles Among Signalized Intersections,2025,2025 IEEE 3rd International Conference on Image Processing and Computer Applications (ICIPCA),
-wos,Autonomous Traffic Regulator,2025,"2025 IEEE TRANSPORTATION ELECTRIFICATION CONFERENCE AND EXPO, ASIA-PACIFIC, ITEC ASIA-PACIFIC",
-wos,Multi-Objective Reinforcement Learning With Physics-Aware Vehicle Dynamics for Safe and Efficient Adaptive Cruise Control,2026,INTERNATIONAL JOURNAL OF INTELLIGENT TRANSPORTATION SYSTEMS RESEARCH,
-wos,FedLight: Federated Reinforcement Learning for Autonomous Multi-Intersection Traffic Signal Control,2021,2021 58TH ACM/IEEE DESIGN AUTOMATION CONFERENCE (DAC),
-wos,Parallel System-Based Predictive Control for Traffic Signals in Large-Scale Road Networks,2023,"2023 IEEE 26TH INTERNATIONAL CONFERENCE ON INTELLIGENT TRANSPORTATION SYSTEMS, ITSC",
-ieee,Edge-Deployed Federated Reinforcement Learning for Traffic Signal Optimization,2026,2026 International Conference on Emerging Trends and Innovations in ICT (ICEI),
-wos,Trajectory Planning for Multiple Autonomous Vehicles at Short-Distance Tandem Signalized Intersections Based on Rule-Free Framework,2024,ADVANCED INTELLIGENT SYSTEMS,
-wos,Multi-Hop Upstream Anticipatory Traffic Signal Control With Deep Reinforcement Learning,2025,IEEE OPEN JOURNAL OF INTELLIGENT TRANSPORTATION SYSTEMS,
-ieee,Adaptive Ai Traffic Signal Control,2026,2026 4th International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT),
-ieee,Reinforcement Learning-Driven Adaptive Traffic Signal Control in Metropolitan Areas,2025,2025 International Conference on Electrical Engineering and Informatics (ICEEI),
-ieee,Double deep multiagent reinforcement learning for autonomous driving in traffic maps with road segments and unsignaled intersections,2020,2020 IEEE 23rd International Conference on Intelligent Transportation Systems (ITSC),
-ieee,Research on Performance Evaluation and Improvement of Deep Reinforcement Learning in Traffic Scene Target Detection,2024,2024 4th Asia-Pacific Conference on Communications Technology and Computer Science (ACCTCS),
-wos,Traffic-R1: Reinforced LLMs Bring Human-Like Reasoning to Traffic Signal Control Systems,2026,"PROCEEDINGS OF THE 64TH ANNUAL MEETING OF THE ASSOCIATION FOR COMPUTATIONAL LINGUISTICS, VOL 1: LONG PAPERS",
-ieee,Hybrid Approach for Enhancing Traffic Signal Control with Computer Vision and Reinforcement Learning,2023,2023 14th International Conference on Computing Communication and Networking Technologies (ICCCNT),
-ieee,A Multi-Agent Reinforcement Learning Framework with Recurrent Communication Module for Traffic Light Control,2021,2021 IEEE 4th International Conference on Information Systems and Computer Aided Education (ICISCAE),
-wos,Coordinated dual-objective transit signal priority: a deep reinforcement learning approach,2025,TRANSPORTMETRICA B-TRANSPORT DYNAMICS,
-wos,CoSLight: Co-optimizing Collaborator Selection and Decision-making to Enhance Traffic Signal Control,2024,"PROCEEDINGS OF THE 30TH ACM SIGKDD CONFERENCE ON KNOWLEDGE DISCOVERY AND DATA MINING, KDD 2024",
-wos,Traffic Signal Control for Large-scale Scenario: A Deep Reinforcement Learning-based Cooperative Approach,2024,"2024 12TH INTERNATIONAL CONFERENCE ON SYSTEMS AND CONTROL, ICSC",
-scopus,Emergency vehicle signal priority control method for arterial intersections in an intelligent connected environment,2026,Scientific Reports,
-wos,Engineering Application Progress of Multi-Agent Deep Reinforcement Learning,2025,"2025 IEEE 19TH INTERNATIONAL CONFERENCE ON CONTROL & AUTOMATION, ICCA",
-wos,A hybrid approach to urban traffic flow optimization: Integration of Karnaugh Maps and reinforcement learning,2026,PAMUKKALE UNIVERSITY JOURNAL OF ENGINEERING SCIENCES-PAMUKKALE UNIVERSITESI MUHENDISLIK BILIMLERI DERGISI,
-wos,Reinforcement Learning for Multi-Agent Systems with an Application to Distributed Predictive Cruise Control,2020,2020 AMERICAN CONTROL CONFERENCE (ACC),
-wos,Integration of Decentralized Graph-Based Multi-Agent Reinforcement Learning with Digital Twin for Traffic Signal Optimization,2024,SYMMETRY-BASEL,
-ieee,A Comprehensive Survey on Value-Based and Policy-Based Reinforcement Learning for Traffic Optimization,2025,"2025 2nd International Conference on Research Methodologies in Knowledge Management, Artificial Intelligence and Telecommunication Engineering (RMKMATE)",
-wos,Problem feature based meta-heuristics with Q-learning for solving urban traffic light scheduling problems,2023,APPLIED SOFT COMPUTING,
-wos,Multi-Agent Reinforcement Learning for Traffic Signal Control: Algorithms and Robustness Analysis,2020,2020 IEEE 23RD INTERNATIONAL CONFERENCE ON INTELLIGENT TRANSPORTATION SYSTEMS (ITSC),
-wos,Adaptive Traffic Light Management for Mobility and Accessibility in Smart Cities,2025,SUSTAINABILITY,
-ieee,Smart Traffic Management Deep Reinforcement Learning for Signal Optimization Using SUMO,2025,2025 6th International Conference on Inventive Research in Computing Applications (ICIRCA),
-ieee,Enhancing Autonomous Vehicle Navigation in Complex Intersections Using Multi-View Proximal Policy Optimisation Algorithm,2026,"2026 IEEE International Conference on Innovation, Ethics & Emerging Tech in Engineering and Computing Education (IE2C)",
-wos,Trajectory Jerking Suppression for Mixed Traffic Flow at a Signalized Intersection: A Trajectory Prediction Based Deep Reinforcement Learning Method,2022,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,
-wos,Reducing collision counts at intersections using reinforcement learning-based adaptive speed control,2026,ARTIFICIAL LIFE AND ROBOTICS,
-wos,A Review of Safety Issue and Safety Enhancement in Dilemma Zones at Signalized Intersections,2026,IEEE ACCESS,
-wos,Radar-vision-V2X fused perception based intelligent control mechanism for service-oriented traffic signals,2026,TRANSPORTMETRICA A-TRANSPORT SCIENCE,
-wos,PrivacySignal: Privacy-Preserving Traffic Signal Control for Intelligent Transportation System,2022,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,
-wos,RT-FedFlow: An efficient framework for real-time traffic signal optimization using federated multi-agent reinforcement learning,2025,ENGINEERING APPLICATIONS OF ARTIFICIAL INTELLIGENCE,
-wos,Multi-Dimensional Double Deep Dynamic Q-Network with Aligned Q-Fusion for Dual-Ring Barrier Traffic Signal Control,2025,APPLIED SCIENCES-BASEL,
-wos,IHG-MA: Inductive heterogeneous graph multi-agent reinforcement learning for multi-intersection traffic signal control,2021,NEURAL NETWORKS,
-ieee,Complex Network Cognition-Based Federated Reinforcement Learning for End-to-End Urban Autonomous Driving,2024,IEEE Transactions on Transportation Electrification,
-wos,"""Less Knowledge is Less"" - An Empirical Study of Intelligent Traffic Signal Network Efficiency Under Partial Information",2024,GLOBECOM 2024-2024 IEEE GLOBAL COMMUNICATIONS CONFERENCE,
-ieee,AI-Driven Smart Traffic Management: Enhancing Urban Mobility with Predictive and Adaptive Intelligence,2025,"2025 Third International Conference on Cyber Physical Systems, Power Electronics and Electric Vehicles (ICPEEV)",
-wos,Intelligent Road Network Management Supported by 6G and Deep Reinforcement Learning,2025,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,
-ieee,Road Traffic: Deep Q-learning Agent Control Traffic lights in the intersection,2022,2022 International Conference on Intelligent Systems and Computer Vision (ISCV),
-wos,How Well Do Reinforcement Learning Approaches Cope With Disruptions? The Case of Traffic Signal Control,2023,IEEE ACCESS,
-wos,Fuzzy Graph and Collective Multiagent Reinforcement Learning for Traffic Signals Control,2021,IEEE INTELLIGENT SYSTEMS,
-wos,iTLM-Q: A Constraint-Based Q-Learning Approach for Intelligent Traffic Light Management,2021,"DATA MANAGEMENT TECHNOLOGIES AND APPLICATIONS, DATA 2020",
-ieee,Deep Q-Network Model for Intelligent Traffic Light,2022,2022 International Symposium on Electronics and Smart Devices (ISESD),
-wos,Digital-Twin-Based Deep Reinforcement Learning Approach for Adaptive Traffic Signal Control,2024,IEEE INTERNET OF THINGS JOURNAL,
-wos,Deep Recurrent Q-Learning Method for Single Intersection Signal Control,2020,RESILIENCE AND SUSTAINABLE TRANSPORTATION SYSTEMS: PROCEEDINGS OF THE 13TH ASIA PACIFIC TRANSPORTATION DEVELOPMENT CONFERENCE,
-wos,Effective Traffic Signal Control with Offline-to-Online Reinforcement Learning,2023,2023 IEEE/RSJ INTERNATIONAL CONFERENCE ON INTELLIGENT ROBOTS AND SYSTEMS (IROS),
-wos,A Novel Multi-Agent Distributional Reinforcement Learning for Traffic Signal Control,2026,IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY,
-wos,eMARLIN: Distributed Coordinated Adaptive Traffic Signal Control with Topology-Embedding Propagation,2024,TRANSPORTATION RESEARCH RECORD,
-wos,QueueLearner: A Knowledge-Combined Reinforcement Learning to Understand Queuing Evolution in Isolated Traffic Signal Control,2022,2022 IEEE 25TH INTERNATIONAL CONFERENCE ON INTELLIGENT TRANSPORTATION SYSTEMS (ITSC),
-wos,Enhancing traffic signal control through model-based reinforcement learning and policy reuse,2026,EXPERT SYSTEMS WITH APPLICATIONS,
-wos,Eco-driving Strategy for Hybrid Electric Vehicles Considering the Traffic-light Information,2025,"2025 SICE FESTIVAL WITH ANNUAL CONFERENCE, SICE FES",
-ieee,LLM-TrafficBrain: An Information-Centric Framework for Dynamic Signal Control with Large Language Models,2025,2025 IEEE 26th China Conference on System Simulation Technology and its Applications (CCSSTA),
-wos,A Reinforcement Learning Based Traffic Control Strategy in a Macroscopic Fundamental Diagram Region,2022,JOURNAL OF ADVANCED TRANSPORTATION,
-wos,Deep Reinforcement Learning -based Speed Planning and Torque Distribution Strategy for Dual-motor-drive EV in Urban Scenarios,2025,"2025 IEEE 102ND VEHICULAR TECHNOLOGY CONFERENCE, VTC2025-FALL",
-wos,Application of Ensemble Learning and VISSIM in Intersection Traffic Flow Prediction and Signal Timing Optimization,2024,IEEE ACCESS,
-wos,Origin-Destination Pattern Effects on Large-Scale Mixed Traffic Control via Multi-Agent Reinforcement Learning,2025,"2025 IEEE 28TH INTERNATIONAL CONFERENCE ON INTELLIGENT TRANSPORTATION SYSTEMS, ITSC",
-wos,Intelligent Control of Urban Intersection Traffic Light Based on Reinforcement Learning Algorithm,2021,"2021 26TH INTERNATIONAL COMPUTER CONFERENCE, COMPUTER SOCIETY OF IRAN (CSICC)",
-wos,Traffic Signal Time Optimization Based on Deep Q-Network,2021,APPLIED SCIENCES-BASEL,
-ieee,A Unified Offline Reinforcement Learning Benchmark for Mixed-Autonomy Traffic Signal Control,2026,2026 IEEE 104th Vehicular Technology Conference (VTC2026-Fall),
-wos,Sequential game guided multi-agent reinforcement learning approach for cooperative decision making of autonomous vehicles at unsignalized intersections in mixed-autonomy traffic,2025,PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART D-JOURNAL OF AUTOMOBILE ENGINEERING,
-wos,Intelligent vehicle pedestrian light (IVPL): A deep reinforcement learning approach for traffic signal control,2023,TRANSPORTATION RESEARCH PART C-EMERGING TECHNOLOGIES,
-wos,Hybrid Prediction-Based Approach for Traffic Signal Control Problem,2022,OPTICAL MEMORY AND NEURAL NETWORKS,
-wos,SafeLight: A Reinforcement Learning Method toward Collision-Free Traffic Signal Control,2023,"THIRTY-SEVENTH AAAI CONFERENCE ON ARTIFICIAL INTELLIGENCE, VOL 37 NO 12",
-wos,Cooperative Multi-Intersection Traffic Signal Control Based on Deep Reinforcement Learning,2019,CICTP 2019: TRANSPORTATION IN CHINA-CONNECTING THE WORLD,
-wos,TRAFFIC SIGNAL CONTROL SYSTEM VIA COLLABORATION BETWEEN LARGE LANGUAGE MODELS AND REINFORCEMENT LEARNING,2025,"2025 9TH IEEE INTERNATIONAL CONFERENCE ON NETWORK INTELLIGENCE AND DIGITAL CONTENT, IC-NIDC",
-wos,Traffic Signal Timing via Parallel Reinforcement Learning,2019,SMART TRANSPORTATION SYSTEMS 2019,
-wos,"Baselines, Sample Size, and Supervisory Activity in Guarded Reinforcement-Learning Traffic Signal Control: A SUMO Evidence Audit",2026,APPLIED SCIENCES-BASEL,
-wos,Explainable AI and Evolutionary Green Power Optimization for Secure Signal Processing in SGs with Privacy-Preserving Traffic Signal Control,2025,AUTOMATION AND REMOTE CONTROL,
-wos,Transferring experiences in k-nearest neighbors based multiagent reinforcement learning: an application to traffic signal control,2024,AI COMMUNICATIONS,
-ieee,Towards a multi-agent non-player character road network: a Reinforcement Learning approach,2021,2021 IEEE Conference on Games (CoG),
-wos,Hybrid action space approach to traffic signal optimization using deep reinforcement learning,2026,COMPUTERS & OPERATIONS RESEARCH,
-wos,Cooperative Control of Traffic Signals and Vehicle Trajectories Using Multi-Agent Actor-Critic Approach With Vehicle-Road-Cloud Integration,2026,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,
-wos,Federated hierarchical reinforcement learning for adaptive traffic signal control,2026,TRANSPORTATION RESEARCH PART C-EMERGING TECHNOLOGIES,
-ieee,DRL Based Efficient Resource Allocation in Hybrid WiFi/LiFi Systems,2024,2024 IEEE 21st India Council International Conference (INDICON),
-ieee,Reinforcement learning-based traffic signal control,2024,2024 International Conference on Emerging Trends in Networks and Computer Communications (ETNCC),
-ieee,IoT and AI-Driven Dynamic Traffic Signal Manipulation using V2I Communication for Advanced Urban Transportation,2025,2025 International Conference on Intelligent Computing and Control Systems (ICICCS),
-wos,Adversarial Attacks on Deep Reinforcement Learning-based Traffic Signal Control Systems with Colluding Vehicles,2023,ACM TRANSACTIONS ON INTELLIGENT SYSTEMS AND TECHNOLOGY,
-ieee,Adaptive Urban Traffic Control Multimodal with AI and Visible Light Communication (VLC),2026,2026 10th International Young Engineers Forum on Electrical and Computer Engineering (YEF-ECE),
-wos,Pri-DDQN: learning adaptive traffic signal control strategy through a hybrid agent,2025,COMPLEX & INTELLIGENT SYSTEMS,
-ieee,A Deep Reinforcement Learning-Based Cooperative Traffic Signal System Through Dual-Sensing Max Pressure Control,2023,2023 9th International Conference on Mechanical and Electronics Engineering (ICMEE),
-wos,IoT-Simulated Digital Twin with AI Traffic Signal Control for Real-Time Traffic Optimization in SUMO,2026,SENSORS,
-wos,Hierarchical traffic signal optimization using reinforcement learning and traffic prediction with long-short term memory,2021,EXPERT SYSTEMS WITH APPLICATIONS,
-ieee,Traffic Signal Control via Predictive Reinforcement Learning and Multiple-Time-Slice Modelling,2024,2024 5th International Conference on Electronic Communication and Artificial Intelligence (ICECAI),
-wos,A multi-agent reinforcement learning framework for integrated traffic signal control and dynamic bus lane access management,2026,TRANSPORTATION RESEARCH PART C-EMERGING TECHNOLOGIES,
-wos,Revolutionizing urban traffic management: A 6G-enabled Aitken multi-layer perceptron probabilistic deep recurrent Q learning with model predictive control,2026,EXPERT SYSTEMS WITH APPLICATIONS,
-ieee,Reinforcement Learning based Intelligent Traffic Signal Control using n-step SARSA,2021,2021 International Conference on Artificial Intelligence and Smart Systems (ICAIS),
+wos,Eco-driving strategies using reinforcement learning for mixed traffic in the vicinity of signalized intersections,2024,TRANSPORTATION RESEARCH PART C-EMERGING TECHNOLOGIES,N
+wos,Flexible Traffic Signal Control via Multi-Objective Reinforcement Learning,2023,IEEE ACCESS,Y
+wos,Large-Scale Traffic Signal Control Using a Novel Multiagent Reinforcement Learning,2021,IEEE TRANSACTIONS ON CYBERNETICS,Y
+ieee,Deep Imitation Learning for Traffic Signal Control and Operations Based on Graph Convolutional Neural Networks,2020,2020 IEEE 23rd International Conference on Intelligent Transportation Systems (ITSC),N
+wos,Assessment of Reward Functions for Reinforcement Learning Traffic Signal Control under Real-World Limitations,2020,"2020 IEEE INTERNATIONAL CONFERENCE ON SYSTEMS, MAN, AND CYBERNETICS (SMC)",Y
+wos,Deep Reinforcement Learning Two-Way Transit Signal Priority Algorithm for Optimizing Headway Adherence and Speed,2023,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,Y
+ieee,STGIC: Spatio-Temporal Graph Intention Coordination for Multi-Agent Traffic Signal Control,2026,"2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",Y
+ieee,Development of Machine Intelligence for Self-Driving Vehicles Through Video Capturing,2024,2024 20th IEEE/ASME International Conference on Mechatronic and Embedded Systems and Applications (MESA),N
+wos,GAN and Multi-Agent DRL Based Decentralized Traffic Light Signal Control,2022,IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY,Y
+ieee,Development of Dynamic Traffic Control Based on Congestion Level Using IoT,2025,2025 International Conference on Computing and Communication Technologies (ICCCT),N
+wos,FGLight: Learning Neighbor-level Information for Traffic Signal Control,2025,"PROCEEDINGS OF THE 24TH INTERNATIONAL CONFERENCE ON AUTONOMOUS AGENTS AND MULTIAGENT SYSTEMS, AAMAS 2025",Y
+ieee,Learning-Based Collaborative Speed Planning and Energy Management of Electric Vehicles Among Signalized Intersections,2025,2025 IEEE 3rd International Conference on Image Processing and Computer Applications (ICIPCA),N
+wos,Autonomous Traffic Regulator,2025,"2025 IEEE TRANSPORTATION ELECTRIFICATION CONFERENCE AND EXPO, ASIA-PACIFIC, ITEC ASIA-PACIFIC",N
+wos,Multi-Objective Reinforcement Learning With Physics-Aware Vehicle Dynamics for Safe and Efficient Adaptive Cruise Control,2026,INTERNATIONAL JOURNAL OF INTELLIGENT TRANSPORTATION SYSTEMS RESEARCH,N
+wos,FedLight: Federated Reinforcement Learning for Autonomous Multi-Intersection Traffic Signal Control,2021,2021 58TH ACM/IEEE DESIGN AUTOMATION CONFERENCE (DAC),Y
+wos,Parallel System-Based Predictive Control for Traffic Signals in Large-Scale Road Networks,2023,"2023 IEEE 26TH INTERNATIONAL CONFERENCE ON INTELLIGENT TRANSPORTATION SYSTEMS, ITSC",N
+ieee,Edge-Deployed Federated Reinforcement Learning for Traffic Signal Optimization,2026,2026 International Conference on Emerging Trends and Innovations in ICT (ICEI),Y
+wos,Trajectory Planning for Multiple Autonomous Vehicles at Short-Distance Tandem Signalized Intersections Based on Rule-Free Framework,2024,ADVANCED INTELLIGENT SYSTEMS,N
+wos,Multi-Hop Upstream Anticipatory Traffic Signal Control With Deep Reinforcement Learning,2025,IEEE OPEN JOURNAL OF INTELLIGENT TRANSPORTATION SYSTEMS,Y
+ieee,Adaptive Ai Traffic Signal Control,2026,2026 4th International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT),N
+ieee,Reinforcement Learning-Driven Adaptive Traffic Signal Control in Metropolitan Areas,2025,2025 International Conference on Electrical Engineering and Informatics (ICEEI),Y
+ieee,Double deep multiagent reinforcement learning for autonomous driving in traffic maps with road segments and unsignaled intersections,2020,2020 IEEE 23rd International Conference on Intelligent Transportation Systems (ITSC),N
+ieee,Research on Performance Evaluation and Improvement of Deep Reinforcement Learning in Traffic Scene Target Detection,2024,2024 4th Asia-Pacific Conference on Communications Technology and Computer Science (ACCTCS),N
+wos,Traffic-R1: Reinforced LLMs Bring Human-Like Reasoning to Traffic Signal Control Systems,2026,"PROCEEDINGS OF THE 64TH ANNUAL MEETING OF THE ASSOCIATION FOR COMPUTATIONAL LINGUISTICS, VOL 1: LONG PAPERS",Y
+ieee,Hybrid Approach for Enhancing Traffic Signal Control with Computer Vision and Reinforcement Learning,2023,2023 14th International Conference on Computing Communication and Networking Technologies (ICCCNT),Y
+ieee,A Multi-Agent Reinforcement Learning Framework with Recurrent Communication Module for Traffic Light Control,2021,2021 IEEE 4th International Conference on Information Systems and Computer Aided Education (ICISCAE),Y
+wos,Coordinated dual-objective transit signal priority: a deep reinforcement learning approach,2025,TRANSPORTMETRICA B-TRANSPORT DYNAMICS,Y
+wos,CoSLight: Co-optimizing Collaborator Selection and Decision-making to Enhance Traffic Signal Control,2024,"PROCEEDINGS OF THE 30TH ACM SIGKDD CONFERENCE ON KNOWLEDGE DISCOVERY AND DATA MINING, KDD 2024",Y
+wos,Traffic Signal Control for Large-scale Scenario: A Deep Reinforcement Learning-based Cooperative Approach,2024,"2024 12TH INTERNATIONAL CONFERENCE ON SYSTEMS AND CONTROL, ICSC",Y
+scopus,Emergency vehicle signal priority control method for arterial intersections in an intelligent connected environment,2026,Scientific Reports,N
+wos,Engineering Application Progress of Multi-Agent Deep Reinforcement Learning,2025,"2025 IEEE 19TH INTERNATIONAL CONFERENCE ON CONTROL & AUTOMATION, ICCA",N
+wos,A hybrid approach to urban traffic flow optimization: Integration of Karnaugh Maps and reinforcement learning,2026,PAMUKKALE UNIVERSITY JOURNAL OF ENGINEERING SCIENCES-PAMUKKALE UNIVERSITESI MUHENDISLIK BILIMLERI DERGISI,Y
+wos,Reinforcement Learning for Multi-Agent Systems with an Application to Distributed Predictive Cruise Control,2020,2020 AMERICAN CONTROL CONFERENCE (ACC),N
+wos,Integration of Decentralized Graph-Based Multi-Agent Reinforcement Learning with Digital Twin for Traffic Signal Optimization,2024,SYMMETRY-BASEL,Y
+ieee,A Comprehensive Survey on Value-Based and Policy-Based Reinforcement Learning for Traffic Optimization,2025,"2025 2nd International Conference on Research Methodologies in Knowledge Management, Artificial Intelligence and Telecommunication Engineering (RMKMATE)",N
+wos,Problem feature based meta-heuristics with Q-learning for solving urban traffic light scheduling problems,2023,APPLIED SOFT COMPUTING,Y
+wos,Multi-Agent Reinforcement Learning for Traffic Signal Control: Algorithms and Robustness Analysis,2020,2020 IEEE 23RD INTERNATIONAL CONFERENCE ON INTELLIGENT TRANSPORTATION SYSTEMS (ITSC),Y
+wos,Adaptive Traffic Light Management for Mobility and Accessibility in Smart Cities,2025,SUSTAINABILITY,N
+ieee,Smart Traffic Management Deep Reinforcement Learning for Signal Optimization Using SUMO,2025,2025 6th International Conference on Inventive Research in Computing Applications (ICIRCA),Y
+ieee,Enhancing Autonomous Vehicle Navigation in Complex Intersections Using Multi-View Proximal Policy Optimisation Algorithm,2026,"2026 IEEE International Conference on Innovation, Ethics & Emerging Tech in Engineering and Computing Education (IE2C)",N
+wos,Trajectory Jerking Suppression for Mixed Traffic Flow at a Signalized Intersection: A Trajectory Prediction Based Deep Reinforcement Learning Method,2022,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,N
+wos,Reducing collision counts at intersections using reinforcement learning-based adaptive speed control,2026,ARTIFICIAL LIFE AND ROBOTICS,N
+wos,A Review of Safety Issue and Safety Enhancement in Dilemma Zones at Signalized Intersections,2026,IEEE ACCESS,N
+wos,Radar-vision-V2X fused perception based intelligent control mechanism for service-oriented traffic signals,2026,TRANSPORTMETRICA A-TRANSPORT SCIENCE,N
+wos,PrivacySignal: Privacy-Preserving Traffic Signal Control for Intelligent Transportation System,2022,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,Y
+wos,RT-FedFlow: An efficient framework for real-time traffic signal optimization using federated multi-agent reinforcement learning,2025,ENGINEERING APPLICATIONS OF ARTIFICIAL INTELLIGENCE,Y
+wos,Multi-Dimensional Double Deep Dynamic Q-Network with Aligned Q-Fusion for Dual-Ring Barrier Traffic Signal Control,2025,APPLIED SCIENCES-BASEL,Y
+wos,IHG-MA: Inductive heterogeneous graph multi-agent reinforcement learning for multi-intersection traffic signal control,2021,NEURAL NETWORKS,Y
+ieee,Complex Network Cognition-Based Federated Reinforcement Learning for End-to-End Urban Autonomous Driving,2024,IEEE Transactions on Transportation Electrification,N
+wos,"""Less Knowledge is Less"" - An Empirical Study of Intelligent Traffic Signal Network Efficiency Under Partial Information",2024,GLOBECOM 2024-2024 IEEE GLOBAL COMMUNICATIONS CONFERENCE,Y
+ieee,AI-Driven Smart Traffic Management: Enhancing Urban Mobility with Predictive and Adaptive Intelligence,2025,"2025 Third International Conference on Cyber Physical Systems, Power Electronics and Electric Vehicles (ICPEEV)",N
+wos,Intelligent Road Network Management Supported by 6G and Deep Reinforcement Learning,2025,IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS,N
+ieee,Road Traffic: Deep Q-learning Agent Control Traffic lights in the intersection,2022,2022 International Conference on Intelligent Systems and Computer Vision (ISCV),Y
+wos,How Well Do Reinforcement Learning Approaches Cope With Disruptions? The Case of Traffic Signal Control,2023,IEEE ACCESS,Y
+wos,Fuzzy Graph and Collective Multiagent Reinforcement Learning for Traffic Signals Control,2021,IEEE INTELLIGENT SYSTEMS,Y
+wos,iTLM-Q: A Constraint-Based Q-Learning Approach for Intelligent Traffic Light Management,2021,"DATA MANAGEMENT TECHNOLOGIES AND APPLICATIONS, DATA 2020",Y
+ieee,Deep Q-Network Model for Intelligent Traffic Light,2022,2022 International Symposium on Electronics and Smart Devices (ISESD),Y
+wos,Digital-Twin-Based Deep Reinforcement Learning Approach for Adaptive Traffic Signal Control,2024,IEEE INTERNET OF THINGS JOURNAL,Y
+wos,Deep Recurrent Q-Learning Method for Single Intersection Signal Control,2020,RESILIENCE AND SUSTAINABLE TRANSPORTATION SYSTEMS: PROCEEDINGS OF THE 13TH ASIA PACIFIC TRANSPORTATION DEVELOPMENT CONFERENCE,Y
+wos,Effective Traffic Signal Control with Offline-to-Online Reinforcement Learning,2023,2023 IEEE/RSJ INTERNATIONAL CONFERENCE ON INTELLIGENT ROBOTS AND SYSTEMS (IROS),Y
+wos,A Novel Multi-Agent Distributional Reinforcement Learning for Traffic Signal Control,2026,IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY,Y
+wos,eMARLIN: Distributed Coordinated Adaptive Traffic Signal Control with Topology-Embedding Propagation,2024,TRANSPORTATION RESEARCH RECORD,Y
+wos,QueueLearner: A Knowledge-Combined Reinforcement Learning to Understand Queuing Evolution in Isolated Traffic Signal Control,2022,2022 IEEE 25TH INTERNATIONAL CONFERENCE ON INTELLIGENT TRANSPORTATION SYSTEMS (ITSC),Y
+wos,Enhancing traffic signal control through model-based reinforcement
