@@ -1,1 +1,2 @@
 iteration,date,databases,change_made,gold_retrieved_union,recall_union,precision_sample,decision
+1,04/12/2026,Scopus; WoS; IEEE Xplore,Strings S1-S3 v1.0,19/20,0.95,0.64,Pass - lock Search Protocol v1.0
