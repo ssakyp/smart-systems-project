@@ -6,7 +6,7 @@
 | Date | 17 Oct 2026 |
 | Reporting framework | PRISMA 2020 (27-item checklist + abstract checklist + flow diagram, new review, databases + other sources); PRISMA-S for search reporting |
 | Registration | Planned: OSF Registries (open, free). Record the OSF DOI here once registered. |
-| Reviewers | **R1** — Rakhimzhanov Amangeldy; **R2** — Nurkin Aidar |
+| Reviewers | **R1** — Rakhimzhanov Amangeldy; **R2** — Nurkin Aidar; **R3** — Sultan Sakyp  |
 
 ## 1. Title
 Smart Traffic Lights That Learn: A Systematic Literature Review of Reinforcement Learning for Traffic Signal Control — From Simulation to Real Streets.

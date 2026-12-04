@@ -101,7 +101,7 @@ def build_markdown() -> str:
         'title: "Smart Traffic Lights That Learn"\n'
         'subtitle: "A Systematic Literature Review of Reinforcement Learning for Traffic Signal Control — '
         'From Simulation to Real Streets. Project documentation: Steps 1–27"\n'
-        'author: ["Rakhimzhanov Amangeldy", "Nurkin Aidar"]\n'
+        'author: ["Rakhimzhanov Amangeldy", "Nurkin Aidar", "Sultan Sakyp"]\n'
         f'date: "{date.today().strftime("%d %B %Y")}"\n'
         "---\n\n"
     )

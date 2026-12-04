@@ -2,7 +2,7 @@
 
 **A Systematic Literature Review of Reinforcement Learning for Traffic Signal Control — From Simulation to Real Streets**
 
-Rakhimzhanov Amangeldy · Nurkin Aidar
+Rakhimzhanov Amangeldy · Nurkin Aidar· Sultan Sakyp
 
 This repository holds the SLR as a reproducible research project. It contains the planning and protocol documents, the locked search strategy, and a Python pipeline (`slr/`) for Steps 13–27. The pipeline produces the master evidence register, the PRISMA 2020 flow diagram, the quality-assessment and extraction sheets, and all synthesis tables and figures, computed directly from the database exports and the reviewers' decisions. The original project proposal is `docs/00_Project_Proposal.docx`.
 

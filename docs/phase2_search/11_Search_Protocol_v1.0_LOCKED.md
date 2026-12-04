@@ -21,3 +21,4 @@ Machine-readable configuration used by the pipeline: `slr/config.py`.
 |---|---|---|---|
 | Reviewer 1 | Rakhimzhanov Amangeldy | | |
 | Reviewer 2 | Nurkin Aidar | | |
+| Reviewer 3 | Sultan Sakyp | | |
