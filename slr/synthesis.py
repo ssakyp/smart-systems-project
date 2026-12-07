@@ -183,11 +183,24 @@ def bibliometrics(tech: pd.DataFrame, out: Path) -> dict[str, pd.DataFrame]:
         _savefig(fig, figs / "fig_rl_family_by_year.png")
 
     vr = t["vrl"]
-    fig, ax = plt.subplots(figsize=(7, 3.2))
-    ax.bar([f"VRL{k}\n{l}" for k, l in zip(vr["vrl"], vr["label"])], vr["n_papers"],
-           color=[PALETTE[0]] * 3 + [PALETTE[3]] + [PALETTE[2]] * 2)
-    ax.set_title("Validation Realism Level of included studies (RQ3)", fontsize=10)
-    ax.tick_params(axis="x", labelsize=7)
+    fig, ax = plt.subplots(figsize=(7.6, 3.5))
+    short_labels = {
+        0: "VRL 0\nSynthetic\nsimulation",
+        1: "VRL 1\nReal-geometry\nsimulation",
+        2: "VRL 2\nReal-data\nsimulation",
+        3: "VRL 3\nHIL / live\nshadow mode",
+        4: "VRL 4\nField\ntest",
+        5: "VRL 5\nSustained\ndeployment",
+    }
+    bars = ax.bar([short_labels.get(int(k), f"VRL{k}\n{l}") for k, l in zip(vr["vrl"], vr["label"])],
+                  vr["n_papers"], width=0.58,
+                  color=[PALETTE[0]] * 3 + [PALETTE[3]] + [PALETTE[2]] * 2)
+    for bar, v in zip(bars, vr["n_papers"]):
+        ax.text(bar.get_x() + bar.get_width() / 2, v + 1.8, str(v), ha="center", va="bottom", fontsize=8, fontweight="bold")
+    ax.set_ylim(0, max(vr["n_papers"]) * 1.14)
+    ax.set_ylabel("Number of papers", fontsize=8.5)
+    ax.set_title("Validation Realism Level of included studies (RQ3)", fontsize=10, pad=10)
+    ax.tick_params(axis="x", labelsize=7.5)
     ax.spines[["top", "right"]].set_visible(False)
     _savefig(fig, figs / "fig_vrl_distribution.png")
 
