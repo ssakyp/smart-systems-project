@@ -1,1 +1,11 @@
 ref_id,paper_id,citation_in_text,doi,doi_resolves,metadata_matches_publisher,retracted_check,cited_claim_supported,checked_by,notes
+REF01,BG01,Noaeen et al. (2022) [1],10.1016/j.eswa.2022.116830,Y,Y,Clear,Y,R1,Prior SLR baseline (160 articles up to Mar 2020)
+REF02,BG02,Haydari & Yilmaz (2022) [2],10.1109/TITS.2020.3008612,Y,Y,Clear,Y,R1,DRL in ITS narrative survey
+REF03,BG03,Wei et al. (2021) [3],10.1145/3447556.3447565,Y,Y,Clear,Y,R1,Survey on RL-TSC models and evaluation
+REF04,BG04,Chen et al. (2022) [4],10.48550/arXiv.2206.11996,Y,Y,Clear,Y,R2,Deployment challenges position review
+REF05,BG05,Page et al. (2021) [5],10.1136/bmj.n71,Y,Y,Clear,Y,R3,PRISMA 2020 reporting guideline
+REF06,P169,Fan et al. (2025) [6],10.1109/tits.2024.3510379,Y,Y,Clear,Y,R2,Action masking PPO with dual-ring phase constraints
+REF07,P174,Lai et al. (2025) [7],10.1145/3690624.3709379,Y,Y,Clear,Y,R3,LLMLight emerging LLM-RL hybrid controller
+REF08,P181,Bouriachi et al. (2026) [8],10.3390/su18147010,Y,Y,Clear,Y,R2,VRL 3 HIL / Edge AI OPC UA controller
+REF09,P210,Kumarasamy et al. (2026) [9],10.3390/sym18101659,Y,Y,Clear,Y,R2,VRL 4 decentralized MARL smart-corridor field trial
+REF10,P006,Wei et al. (2019) [10],10.1145/3357384.3357902,Y,Y,Clear,Y,R1,CoLight foundational graph-attention MARL benchmark

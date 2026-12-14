@@ -6,7 +6,7 @@ Rakhimzhanov Amangeldy · Nurkin Aidar · Sultan Sakyp
 
 This repository holds the SLR as a reproducible research project. It contains the planning and protocol documents, the locked search strategy (Protocol v1.0 + Amendment A1), and a Python pipeline (`slr/`) for Steps 13–27. The pipeline produces the master evidence register, the PRISMA 2020 flow diagram, the quality-assessment and extraction sheets, and all synthesis tables and figures, computed directly from the database exports and the reviewers' decisions. The original project proposal is `docs/00_Project_Proposal.docx`.
 
-## Status of Steps 1–27 (90% Endterm Milestone)
+## Status of Steps 1–27 (100% Final Submission — Frozen Corpus v1.0)
 
 | Step | Deliverable | Status |
 |---|---|---|
@@ -20,7 +20,7 @@ This repository holds the SLR as a reproducible research project. It contains th
 | 9 Search strings | `docs/phase2_search/09_Database_Search_Strings.md`, `data/protocol/search_strings.json` | ✅ Done (written and verified for all three databases) |
 | 10 Pilot | `docs/phase2_search/10_Pilot_Search.md`, `data/protocol/known_relevant_papers.csv`, `python -m slr pilot` | ✅ Done (19/20 recall = 95.0%, 64.0% precision on 100-title sample) |
 | 11 Lock | `docs/phase2_search/11_Search_Protocol_v1.0_LOCKED.md` | ✅ Done (signed and locked 04/12/2026) |
-| 12 Multi-wave plan | `docs/phase2_search/12_Multi_Wave_Search_Plan.md` | ✅ Done (Wave 1 complete; Wave 4 update scheduled pre-submission) |
+| 12 Multi-wave plan | `docs/phase2_search/12_Multi_Wave_Search_Plan.md` | ✅ Done (Wave 1 frozen 04/12/2026 for Final Submission; Waves 2–4 deferred to journal expansion) |
 | 13 Master register | `outputs/Master_Evidence_Register.xlsx` (15 sheets), `python -m slr workbook` | ✅ Populated (all 15 sheets built from Wave 1 & Frozen Corpus v1.0) |
 | 14 Deduplication | `python -m slr dedup` | ✅ Done (2,494 raw → 1,977 unique; 517 duplicates + 10 fuzzy pairs resolved; 1,928 eligible) |
 | 15 Title/abstract screening | `python -m slr screen-ta` | ✅ Done (1,928 screened; 193-record calibration sample; 1,555 advanced to full text) |
@@ -79,6 +79,7 @@ data/quality/            quality assessment sheet (reviewers fill scores)
 data/extraction/         technical + quantitative extraction sheets (reviewers fill)
 data/synthesis/          RQ evidence and research-gap tables (reviewers fill)
 outputs/                 PRISMA diagram, synthesis report, tables, figures, master workbook (generated)
+exam/                    Final examination presentation (.pptx), supplementary ZIP, and README.txt
 scripts/                 report builder and deterministic metadata/extraction enrichment scripts
 slr/                     pipeline source code
 tests/                   unit + end-to-end tests with synthetic fixtures (not review evidence)
